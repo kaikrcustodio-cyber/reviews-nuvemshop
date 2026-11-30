@@ -1,8 +1,8 @@
 {
   "productId": "270562711",
-  "avg": 5,
-  "count": 4,
-  "updatedAt": "2026-10-27",
+  "avg": 4.6,
+  "count": 5,
+  "updatedAt": "2026-11-30",
   "reviews": [
     {
       "author": "Caroline",
@@ -30,6 +30,13 @@
       "rating": 5,
       "text": "A minha sandália...é das melhores que já usei. Eu simplesmente adorei. Combina com saia, vestido, calça... maravilhosa. Confortável demais. Já querendo comprar outros modelos da marca, porque realmente vale investir em um bom calçado.",
       "date": "2026-09-16",
+      "verified": true
+    },
+    {
+      "author": "Daniela",
+      "rating": 3,
+      "text": "Machuca atrás e na frente os dedos não ficam confortáveis",
+      "date": "2026-11-30",
       "verified": true
     }
   ]
