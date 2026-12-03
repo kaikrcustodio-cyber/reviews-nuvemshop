@@ -1,8 +1,8 @@
 {
   "productId": "367765267",
   "avg": 5,
-  "count": 2,
-  "updatedAt": "2026-11-04",
+  "count": 3,
+  "updatedAt": "2026-12-03",
   "reviews": [
     {
       "author": "Olga P.",
@@ -17,6 +17,13 @@
       "text": "Maravilhoso. Amei,",
       "date": "2026-11-03",
       "verified": true
+    },
+    {
+      "author": "Mayfpin",
+      "rating": 5,
+      "text": "Muito delicada. Amei!",
+      "date": "2026-12-02",
+      "verified": false
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "productId": "375470772",
   "avg": 5,
-  "count": 4,
-  "updatedAt": "2026-11-20",
+  "count": 5,
+  "updatedAt": "2026-12-03",
   "reviews": [
     {
       "author": "Ana C.",
@@ -30,6 +30,13 @@
       "rating": 5,
       "text": "Muito boa",
       "date": "2026-11-19",
+      "verified": true
+    },
+    {
+      "author": "Angela R.",
+      "rating": 5,
+      "text": "Sandália linda e muito confortável, acabamento perfeito. Amei demais.",
+      "date": "2026-12-02",
       "verified": true
     }
   ]

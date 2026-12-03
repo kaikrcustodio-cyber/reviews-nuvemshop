@@ -1,8 +1,8 @@
 {
   "productId": "270562571",
   "avg": 4.4,
-  "count": 8,
-  "updatedAt": "2026-11-22",
+  "count": 9,
+  "updatedAt": "2026-12-03",
   "reviews": [
     {
       "author": "Camila P.",
@@ -58,6 +58,13 @@
       "rating": 5,
       "text": "Linda sandália e calça muito bem  Salto super confortável!",
       "date": "2026-11-21",
+      "verified": true
+    },
+    {
+      "author": "Daniela P.",
+      "rating": 5,
+      "text": "Maravilhosa e super confortável",
+      "date": "2026-12-02",
       "verified": true
     }
   ]
