@@ -1,8 +1,8 @@
 {
   "productId": "270553228",
-  "avg": 4.8,
-  "count": 26,
-  "updatedAt": "2026-11-04",
+  "avg": 4.9,
+  "count": 27,
+  "updatedAt": "2026-12-04",
   "reviews": [
     {
       "author": "Leticia N.",
@@ -185,6 +185,13 @@
       "text": "Sempre gostei dos sapatos da Regina Rios pela qualidade e conforto.\nUsei o dia todo e não me machucou.",
       "date": "2026-11-04",
       "verified": true
+    },
+    {
+      "author": "Marlize A.",
+      "rating": 5,
+      "text": "Belíssimo!!! Amei!!!",
+      "date": "2026-12-03",
+      "verified": false
     }
   ]
 }
