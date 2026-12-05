@@ -1,8 +1,8 @@
 {
   "productId": "361064130",
   "avg": 5,
-  "count": 1,
-  "updatedAt": "2026-10-27",
+  "count": 2,
+  "updatedAt": "2026-12-05",
   "reviews": [
     {
       "author": "Ana O.",
@@ -10,6 +10,13 @@
       "text": "Linda , confortável perfeita...amei....😍",
       "date": "2026-10-08",
       "verified": true
+    },
+    {
+      "author": "Regina B.",
+      "rating": 5,
+      "text": "Recebi a minha  hoje, recomendo  maravilhosa  confortável, veio até  antes. Obrigada  a todos vcs.",
+      "date": "2026-12-04",
+      "verified": false
     }
   ]
 }
