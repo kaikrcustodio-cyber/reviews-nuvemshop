@@ -1,8 +1,8 @@
 {
   "productId": "366607733",
   "avg": 5,
-  "count": 1,
-  "updatedAt": "2026-11-20",
+  "count": 2,
+  "updatedAt": "2026-12-08",
   "reviews": [
     {
       "author": "Adriana",
@@ -10,6 +10,13 @@
       "text": "Experiência maravilhosa, tive dúvida sobre a entrega e fui mt bem atendida.\nSandália mt confortável e o dourado é bem discreto. Ahhh a entrega foi rápida tb. Parabéns!",
       "date": "2026-11-19",
       "verified": false
+    },
+    {
+      "author": "Elenira S.",
+      "rating": 5,
+      "text": "Infelizmente ficou muito apertada. Solicitei a troca e ainda estou aguardando.",
+      "date": "2026-12-08",
+      "verified": true
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "productId": "322815963",
   "avg": 5,
-  "count": 3,
-  "updatedAt": "2026-11-27",
+  "count": 4,
+  "updatedAt": "2026-12-08",
   "reviews": [
     {
       "author": "Renata A.",
@@ -23,6 +23,13 @@
       "rating": 5,
       "text": "Muito bonita, macia e confortável. Sou cliente há muitos anos, a primeira compra que fiz foi na loja do shopping D. Pedro em Campinas. Tenho a sandália até hoje  todos me perguntam onde comprei.",
       "date": "2026-11-26",
+      "verified": true
+    },
+    {
+      "author": "Lilian P.",
+      "rating": 5,
+      "text": "Gostei bastante",
+      "date": "2026-12-08",
       "verified": true
     }
   ]
