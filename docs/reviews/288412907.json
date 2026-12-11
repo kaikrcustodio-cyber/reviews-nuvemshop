@@ -1,8 +1,8 @@
 {
   "productId": "288412907",
-  "avg": 4.4,
-  "count": 5,
-  "updatedAt": "2026-10-27",
+  "avg": 4.5,
+  "count": 6,
+  "updatedAt": "2026-12-11",
   "reviews": [
     {
       "author": "MARIA R.",
@@ -37,6 +37,13 @@
       "rating": 5,
       "text": "O sapato não e confortável pois tem uma palmilha que não deixa os pés retos no sapato. Tinha uma expectativa muito grande pois o modelo é como eu queria mas não deu certo.",
       "date": "2026-05-16",
+      "verified": true
+    },
+    {
+      "author": "Diana M.",
+      "rating": 5,
+      "text": "Boa qualidade , sou sempre cliente de vocês. Mas não acho firme. Tenho prata velho e preto e não dão firmeza na parte de trás. Muito grande a tira de trás e muito próximas aos dedos as tiras da frente. Para mim isso é um dificultador na segurança do caminhar",
+      "date": "2026-12-10",
       "verified": true
     }
   ]
