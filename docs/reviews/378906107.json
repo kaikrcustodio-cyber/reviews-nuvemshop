@@ -1,14 +1,21 @@
 {
   "productId": "378906107",
   "avg": 5,
-  "count": 1,
-  "updatedAt": "2026-12-05",
+  "count": 2,
+  "updatedAt": "2026-12-15",
   "reviews": [
     {
       "author": "Cristiane P.",
       "rating": 5,
       "text": "Excelente! Amo Regina Rios! 🫶🏻",
       "date": "2026-12-05",
+      "verified": true
+    },
+    {
+      "author": "Priscilla S.",
+      "rating": 5,
+      "text": "Calçado confortável e elegante!",
+      "date": "2026-12-14",
       "verified": true
     }
   ]

@@ -1,8 +1,8 @@
 {
   "productId": "270554231",
   "avg": 5,
-  "count": 9,
-  "updatedAt": "2026-10-27",
+  "count": 10,
+  "updatedAt": "2026-12-15",
   "reviews": [
     {
       "author": "Juliana F.",
@@ -65,6 +65,13 @@
       "rating": 5,
       "text": "Sandália maravilhosa! Linda e muito confortável. Estou muito satisfeita com a compra.",
       "date": "2026-09-20",
+      "verified": true
+    },
+    {
+      "author": "Raquel B.",
+      "rating": 5,
+      "text": "Muito confortável e bonita",
+      "date": "2026-12-14",
       "verified": true
     }
   ]

@@ -1,14 +1,21 @@
 {
   "productId": "270520958",
   "avg": 5,
-  "count": 1,
-  "updatedAt": "2026-10-27",
+  "count": 2,
+  "updatedAt": "2026-12-15",
   "reviews": [
     {
       "author": "Barbara N.",
       "rating": 5,
       "text": "A sandália é linda e confortável, porém um pouco pesada e não flexível.",
       "date": "2026-05-22",
+      "verified": true
+    },
+    {
+      "author": "Aurea M.",
+      "rating": 5,
+      "text": "Linda",
+      "date": "2026-12-14",
       "verified": true
     }
   ]

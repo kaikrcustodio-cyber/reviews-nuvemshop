@@ -1,8 +1,8 @@
 {
   "productId": "357056966",
-  "avg": 1,
-  "count": 1,
-  "updatedAt": "2026-11-20",
+  "avg": 3,
+  "count": 2,
+  "updatedAt": "2026-12-15",
   "reviews": [
     {
       "author": "Luciene S.",
@@ -10,6 +10,13 @@
       "text": "Nao recebi. Informaram que nao tinha o produto para entregar depois que eu paguei....",
       "date": "2026-11-20",
       "verified": true
+    },
+    {
+      "author": "Ana L.",
+      "rating": 5,
+      "text": "Lindo e confortável.",
+      "date": "2026-12-14",
+      "verified": false
     }
   ]
 }

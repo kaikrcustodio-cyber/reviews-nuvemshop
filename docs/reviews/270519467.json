@@ -1,8 +1,8 @@
 {
   "productId": "270519467",
   "avg": 5,
-  "count": 3,
-  "updatedAt": "2026-10-28",
+  "count": 4,
+  "updatedAt": "2026-12-15",
   "reviews": [
     {
       "author": "Maria M.",
@@ -23,6 +23,13 @@
       "rating": 5,
       "text": "Chegou no tempo previsto e ficou linda no meu pé!",
       "date": "2026-10-27",
+      "verified": true
+    },
+    {
+      "author": "Lolita D.",
+      "rating": 5,
+      "text": "Confortável",
+      "date": "2026-12-14",
       "verified": true
     }
   ]

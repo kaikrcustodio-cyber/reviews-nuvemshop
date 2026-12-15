@@ -1,8 +1,8 @@
 {
   "productId": "270560873",
-  "avg": 5,
-  "count": 13,
-  "updatedAt": "2026-11-15",
+  "avg": 4.9,
+  "count": 14,
+  "updatedAt": "2026-12-15",
   "reviews": [
     {
       "author": "Karla",
@@ -93,6 +93,13 @@
       "rating": 5,
       "text": "Extremamente elegante e confortável.",
       "date": "2026-11-14",
+      "verified": true
+    },
+    {
+      "author": "Fernanda A.",
+      "rating": 3,
+      "text": "Solado de borracha, calçado bonito mas qualidade deixa a desejar",
+      "date": "2026-12-13",
       "verified": true
     }
   ]

@@ -1,14 +1,21 @@
 {
   "productId": "369682676",
-  "avg": 5,
-  "count": 1,
-  "updatedAt": "2026-10-27",
+  "avg": 4,
+  "count": 2,
+  "updatedAt": "2026-12-15",
   "reviews": [
     {
       "author": "Mara R.",
       "rating": 5,
       "text": "Lindo e elegante.",
       "date": "2026-10-25",
+      "verified": true
+    },
+    {
+      "author": "Andrea E.",
+      "rating": 3,
+      "text": "O sapato é lindo, mas é muito duro (sola e couro) e mesmo tendo comprado um número maior, ficou pequeno. Pelo jeito nao tem cara de sapato que laceia entao vai continuar apertado.  Acho que nao vou conseguir usar tanto qto gostaria.",
+      "date": "2026-12-14",
       "verified": true
     }
   ]
