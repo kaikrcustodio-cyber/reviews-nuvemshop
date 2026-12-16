@@ -1,8 +1,8 @@
 {
   "productId": "270518629",
-  "avg": 4,
-  "count": 3,
-  "updatedAt": "2026-10-27",
+  "avg": 4.3,
+  "count": 4,
+  "updatedAt": "2026-12-16",
   "reviews": [
     {
       "author": "Larissa C.",
@@ -23,6 +23,13 @@
       "rating": 5,
       "text": "Maravilhosa não vejo a hora de usa-la.\nVou comprar mais.\nObrigada",
       "date": "2026-04-08",
+      "verified": true
+    },
+    {
+      "author": "Diana M.",
+      "rating": 5,
+      "text": "Gostaria que as tiras viessem ate mais próximo do peito do pé",
+      "date": "2026-12-15",
       "verified": true
     }
   ]
