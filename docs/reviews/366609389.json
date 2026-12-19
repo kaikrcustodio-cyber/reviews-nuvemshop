@@ -1,14 +1,21 @@
 {
   "productId": "366609389",
-  "avg": 1,
-  "count": 1,
-  "updatedAt": "2026-12-02",
+  "avg": 2.5,
+  "count": 2,
+  "updatedAt": "2026-12-19",
   "reviews": [
     {
       "author": "Flavia V.",
       "rating": 1,
       "text": "Forma pequena, comprei e não serviu no meu pé",
       "date": "2026-12-01",
+      "verified": true
+    },
+    {
+      "author": "Daniella M.",
+      "rating": 4,
+      "text": "A parte interna da sandália a primeira vez que usei descolou , das duas sandálias !!!!",
+      "date": "2026-12-18",
       "verified": true
     }
   ]

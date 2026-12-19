@@ -1,8 +1,8 @@
 {
   "productId": "276894708",
   "avg": 4.9,
-  "count": 15,
-  "updatedAt": "2026-10-27",
+  "count": 16,
+  "updatedAt": "2026-12-19",
   "reviews": [
     {
       "author": "Núzia",
@@ -107,6 +107,13 @@
       "rating": 5,
       "text": "Amei! Super confortável e linda",
       "date": "2026-10-07",
+      "verified": true
+    },
+    {
+      "author": "Isadora S.",
+      "rating": 5,
+      "text": "Excelente, muito confortável.",
+      "date": "2026-12-18",
       "verified": true
     }
   ]
