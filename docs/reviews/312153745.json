@@ -1,8 +1,8 @@
 {
   "productId": "312153745",
   "avg": 5,
-  "count": 3,
-  "updatedAt": "2026-10-27",
+  "count": 4,
+  "updatedAt": "2026-12-21",
   "reviews": [
     {
       "author": "Alexandra S.",
@@ -23,6 +23,13 @@
       "rating": 5,
       "text": "Amei a sandália, super delicada e confortável",
       "date": "2026-10-13",
+      "verified": true
+    },
+    {
+      "author": "Márcia J.",
+      "rating": 5,
+      "text": "Como sempre, linda e confortável. Material excelente!",
+      "date": "2026-12-20",
       "verified": true
     }
   ]
