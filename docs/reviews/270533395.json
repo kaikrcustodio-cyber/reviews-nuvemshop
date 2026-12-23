@@ -1,8 +1,8 @@
 {
   "productId": "270533395",
-  "avg": 4.4,
-  "count": 17,
-  "updatedAt": "2026-12-16",
+  "avg": 4.3,
+  "count": 18,
+  "updatedAt": "2026-12-23",
   "reviews": [
     {
       "author": "Érica C.",
@@ -121,6 +121,13 @@
       "rating": 3,
       "text": "Produto de média qualidade, o revestimento da sola se soltou na primeira semana de uso.",
       "date": "2026-12-15",
+      "verified": true
+    },
+    {
+      "author": "Juliana F.",
+      "rating": 2,
+      "text": "Não gostei, achei bem desconfortável, o couro é bem duro e machucou meu pé no primeiro uso.",
+      "date": "2026-12-23",
       "verified": true
     }
   ]
