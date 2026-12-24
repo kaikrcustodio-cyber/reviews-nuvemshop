@@ -1,8 +1,8 @@
 {
   "productId": "288348809",
-  "avg": 3.5,
-  "count": 2,
-  "updatedAt": "2026-11-07",
+  "avg": 4,
+  "count": 3,
+  "updatedAt": "2026-12-24",
   "reviews": [
     {
       "author": "Natália M.",
@@ -16,6 +16,13 @@
       "rating": 2,
       "text": "A sandália é linda, porém só calçá-lá, senti um grande desconforto, pois s medida em que o pé se apoia no chão, o salto se inclina p frente, só tocando c uma parte do mesmo no chão.",
       "date": "2026-11-07",
+      "verified": true
+    },
+    {
+      "author": "Soraya S.",
+      "rating": 5,
+      "text": "Muita bonita a sandália. Adorei!",
+      "date": "2026-12-24",
       "verified": true
     }
   ]
