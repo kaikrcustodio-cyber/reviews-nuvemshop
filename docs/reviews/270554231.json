@@ -1,8 +1,8 @@
 {
   "productId": "270554231",
   "avg": 5,
-  "count": 10,
-  "updatedAt": "2026-12-15",
+  "count": 11,
+  "updatedAt": "2026-12-25",
   "reviews": [
     {
       "author": "Juliana F.",
@@ -72,6 +72,13 @@
       "rating": 5,
       "text": "Muito confortável e bonita",
       "date": "2026-12-14",
+      "verified": true
+    },
+    {
+      "author": "Vania T.",
+      "rating": 5,
+      "text": "Gostei muito do acabamento é perfeito.",
+      "date": "2026-12-24",
       "verified": true
     }
   ]
