@@ -1,8 +1,8 @@
 {
   "productId": "270545981",
-  "avg": 4.3,
-  "count": 3,
-  "updatedAt": "2026-10-27",
+  "avg": 4.5,
+  "count": 4,
+  "updatedAt": "2026-12-28",
   "reviews": [
     {
       "author": "Michelli",
@@ -23,6 +23,13 @@
       "rating": 3,
       "text": "Gostei muito\nEla é linda\nBem estilosa\nSó achei ela um pouco Dra\nNão é tão confortável como parece!",
       "date": "2026-04-07",
+      "verified": true
+    },
+    {
+      "author": "Rosangela B.",
+      "rating": 5,
+      "text": "Gostei muito. Bonito e\nConfortavel",
+      "date": "2026-12-28",
       "verified": true
     }
   ]

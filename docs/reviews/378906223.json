@@ -1,14 +1,21 @@
 {
   "productId": "378906223",
-  "avg": 5,
-  "count": 1,
-  "updatedAt": "2026-12-21",
+  "avg": 3,
+  "count": 2,
+  "updatedAt": "2026-12-28",
   "reviews": [
     {
       "author": "Miriam M.",
       "rating": 5,
       "text": "Super confortável e material maravilhoso! Super indico!",
       "date": "2026-12-20",
+      "verified": true
+    },
+    {
+      "author": "Débora G.",
+      "rating": 1,
+      "text": "Não tenho como avaliar um produto q não recebi. Desfe 08/12 minha entrega está parado nos correios e nenhuma ação foi feita até o momento",
+      "date": "2026-12-28",
       "verified": true
     }
   ]
