@@ -1,14 +1,21 @@
 {
   "productId": "312673615",
   "avg": 5,
-  "count": 1,
-  "updatedAt": "2026-10-27",
+  "count": 2,
+  "updatedAt": "2026-12-31",
   "reviews": [
     {
       "author": "Luiza O.",
       "rating": 5,
       "text": "A sandália é de excelente qualidade.  Confortável e muito elegante!",
       "date": "2026-04-13",
+      "verified": true
+    },
+    {
+      "author": "Beatriz M.",
+      "rating": 5,
+      "text": "Produto de ótima qualidade. Entrega no prazo",
+      "date": "2026-12-30",
       "verified": true
     }
   ]
